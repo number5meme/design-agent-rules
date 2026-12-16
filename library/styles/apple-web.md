@@ -4,7 +4,7 @@ For product sites, hardware showcases, brand features, and lightweight stores. T
 
 ## Choosing a Direction
 
-When only an "Apple style" is requested, autonomously decide the layout, color, type hierarchy, and asset approach suited to the project, without automatically adopting a specific parameter preset. For specific parameters, see [When to Read a Preset](../presets/index.md#when-to-read-a-preset).
+After the [official Apple guidance lookup](../../standards/workflow.md#style-selection), decide the layout, color, type hierarchy, and asset approach suited to the project, without automatically adopting a specific parameter preset. For specific parameters, see [When to Read a Preset](../presets/index.md#when-to-read-a-preset).
 
 | Dimension | Basis and optional expression |
 |---|---|

@@ -28,6 +28,14 @@ Handle necessary dependencies per task authorization, project conventions, and e
 
 Form the approach based on audience, content, brand, and purpose. Read methods to solve a specific problem. For parameters, follow [When to Read a Preset](../library/presets/index.md#when-to-read-a-preset).
 
+Choose the source to match the request:
+
+- **Named design system:** Read the maintainer's official guidance for the requested version and the decision at hand. Apple styling requires current Apple design documentation; Liquid Glass specifically requires Apple's Materials guidance. Identify the page consulted and the decision it informed in the reply or existing record. If it is unavailable, report the gap and continue independent work without claiming verification.
+- **Historical style or movement:** When research is needed, consult representative works, original publications, or museum collections. Tie observations to specific examples rather than treating one work as a rule for the movement.
+- **Visual intent or effect:** Start with the project's established direction. Requests such as "simpler" or "frosted" do not alone require a web lookup or imply a particular design system. Research when a missing reference would affect the choice.
+
+When the user specifies the project's brand manual, use the approved manual as the primary source for that brand. Apply findings to the deliverable: check native conventions against the target platform and OS version; verify web behavior in the browser. For a poster or slide, use relevant visual principles and check hierarchy, readability at delivery size, and export quality.
+
 Choose references by the question being investigated: inspect working products or recorded interactions for task flows and exceptional states; use concept work and visual case studies to explore composition, materials, or emotional expression. Neither category is inherently better. Check what the reference actually demonstrates and whether it fits the project's constraints; reputation or awards do not establish suitability or acceptance.
 
 Browsing material does not mean adopting it. When borrowing, record only the dimensions taken; when adopting parameters, record the actual effective values and scope; when explicitly replicating, keep the agreed characteristics. Do not add approvals for ordinary aesthetic choices; confirm material ambiguity per the rules above.

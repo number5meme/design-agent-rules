@@ -24,6 +24,8 @@ Whitespace ratio, out-of-bounds, and alignment warnings are leads for locating p
 
 When rounded shapes are nested, inspect the rendered inner and outer contours together with their intervening gap, borders, and clipping. Look for unintended pinching, uneven corner spacing, or exposed edges. Use the relationship between radii and spacing to diagnose the shape, not as a mandatory subtraction formula; preserve intentional differences and recheck at the relevant sizes.
 
+Check custom capsule controls at their actual display size. Compare the space between each curved end and the visible edge of the adjacent icon or label. Try different label lengths and, for controls with icons, an asymmetric icon. Treat geometric centering and equal padding as starting points.
+
 ## Mobile Layout
 
 - Define the relationship among system areas, content scroll areas, fixed actions, and bottom navigation; safe areas use target platform and actual environment values.

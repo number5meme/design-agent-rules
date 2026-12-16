@@ -6,6 +6,7 @@
     "primary": "#245da8",
     "primary-hover": "#1d4d8c",
     "primary-on-dark": "#a8cdff",
+    "primary-hover-on-dark": "#c2ddff",
     "on-primary": "#ffffff",
     "ink": "#202630",
     "text-secondary": "#596473",
@@ -118,8 +119,17 @@
       "outline": "2px solid {colors.focus-light}",
       "outlineOffset": "3px"
     },
-    "button-primary-focus-on-dark": {
+    "button-primary-on-dark": {
       "extends": "button-primary",
+      "backgroundColor": "{colors.primary-on-dark}",
+      "textColor": "{colors.ink}"
+    },
+    "button-primary-hover-on-dark": {
+      "extends": "button-primary-on-dark",
+      "backgroundColor": "{colors.primary-hover-on-dark}"
+    },
+    "button-primary-focus-on-dark": {
+      "extends": "button-primary-on-dark",
       "outline": "2px solid {colors.focus-dark}",
       "outlineOffset": "3px"
     },
@@ -129,13 +139,25 @@
       "border": "1px solid {colors.control-border}",
       "rounded": "{rounded.md}",
       "padding": "12px 16px",
-      "minHeight": "48px"
+      "minHeight": "48px",
+      "typography": "{typography.label}"
+    },
+    "button-secondary-on-dark": {
+      "extends": "button-secondary",
+      "backgroundColor": "{colors.surface-dark-panel}",
+      "textColor": "{colors.text-on-dark}",
+      "border": "1px solid {colors.control-border-dark}"
     },
     "button-icon": {
       "backgroundColor": "{colors.surface-subtle}",
       "textColor": "{colors.ink}",
       "rounded": "{rounded.md}",
       "size": "48px"
+    },
+    "button-icon-on-dark": {
+      "extends": "button-icon",
+      "backgroundColor": "{colors.surface-dark-raised}",
+      "textColor": "{colors.text-on-dark}"
     },
     "text-link": {
       "textColor": "{colors.primary}",
@@ -162,7 +184,8 @@
       "border": "1px solid {colors.control-border}",
       "rounded": "{rounded.sm}",
       "padding": "12px 16px",
-      "minHeight": "48px"
+      "minHeight": "48px",
+      "typography": "{typography.label}"
     },
     "option-selected": {
       "extends": "option",
@@ -260,6 +283,20 @@
     "light",
     "dark"
   ],
+  "statusSurfaces": {
+    "light": [
+      "canvas",
+      "surface-subtle",
+      "surface-raised",
+      "selected-surface-light"
+    ],
+    "dark": [
+      "surface-dark-base",
+      "surface-dark-panel",
+      "surface-dark-raised",
+      "selected-surface-dark"
+    ]
+  },
   "contrastPairs": [
     {
       "foreground": "{colors.ink}",
@@ -449,6 +486,16 @@
     {
       "foreground": "{colors.on-primary}",
       "background": "{colors.primary-hover}",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "{colors.ink}",
+      "background": "{colors.primary-on-dark}",
+      "minimum": 4.5
+    },
+    {
+      "foreground": "{colors.ink}",
+      "background": "{colors.primary-hover-on-dark}",
       "minimum": 4.5
     },
     {
