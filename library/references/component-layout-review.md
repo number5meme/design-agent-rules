@@ -22,6 +22,8 @@ After changing, confirm together that the target meets requirements, necessary l
 
 Whitespace ratio, out-of-bounds, and alignment warnings are leads for locating problems, not defects in themselves. Judge with the actual screen, reading order, and layout purpose; intentional whitespace, image bleed, and overlays can have a reasonable basis. After finding a problem, fix the cause; do not auto-resize with clearing warnings as the goal, and do not fixedly ignore deviations within some pixel threshold.
 
+At the intended display size, compare the gaps between visible content edges in adjacent components. If a gap looks too tight or too wide, trace both components' padding, the parent gap, margins (including any collapse), line height, and whitespace inside icons. Adjust the contributing layer and recheck the rendered result against similar groups.
+
 When rounded shapes are nested, inspect the rendered inner and outer contours together with their intervening gap, borders, and clipping. Look for unintended pinching, uneven corner spacing, or exposed edges. Use the relationship between radii and spacing to diagnose the shape, not as a mandatory subtraction formula; preserve intentional differences and recheck at the relevant sizes.
 
 Check custom capsule controls at their actual display size. Compare the space between each curved end and the visible edge of the adjacent icon or label. Try different label lengths and, for controls with icons, an asymmetric icon. Treat geometric centering and equal padding as starting points.
